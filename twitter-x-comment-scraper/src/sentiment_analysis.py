@@ -1,4 +1,4 @@
-thonfrom textblob import TextBlob
+from textblob import TextBlob
 import logging
 
 logging.basicConfig(level=logging.INFO)

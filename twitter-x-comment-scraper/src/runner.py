@@ -1,4 +1,4 @@
-thonimport json
+import json
 import os
 import time
 from extractors.twitter_parser import TwitterParser
